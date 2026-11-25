@@ -51,6 +51,7 @@ setup(
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [
+            'angle_control = mycobot_280pi.angle_control:main',
             'camera_display = mycobot_280pi.camera_display:main',
             'follow_display = mycobot_280pi.follow_display:main',
             'listen_real_of_topic = mycobot_280pi.listen_real_of_topic:main',

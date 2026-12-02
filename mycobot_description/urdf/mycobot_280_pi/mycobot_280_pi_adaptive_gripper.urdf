@@ -13,7 +13,7 @@
     </visual>
     <collision>
       <geometry>
-        <mesh filename="package://mycobot_description/urdf/mycobot_280_pi/G_base.dae"/>
+        <mesh filename="package://mycobot_description/urdf/mycobot_280_pi/G_base.dae" scale="0.001 0.001 0.001"/>
       </geometry>
       <origin xyz = "0.0 0 -0.03" rpy = "0 0 1.5708"/>
     </collision>
@@ -30,7 +30,7 @@
     <collision>
       <geometry>
 	     <!--- 0.0 0 -0.04  1.5708 3.14159-->
-       <mesh filename="package://mycobot_description/urdf/mycobot_280_pi/joint1_pi.dae"/>
+       <mesh filename="package://mycobot_description/urdf/mycobot_280_pi/joint1_pi.dae" scale="0.001 0.001 0.001"/>
       </geometry>
     <origin xyz = "0.0 0 0 " rpy = " 0 0 0"/>
     </collision>
@@ -100,7 +100,7 @@
       <collision>
       <geometry>
        <!--- 0.0 0 -0.04 -->
-       <mesh filename="package://mycobot_description/urdf/mycobot_280_pi/joint5.dae"/>
+       <mesh filename="package://mycobot_description/urdf/mycobot_280_pi/joint5.dae" scale="0.001 0.001 0.001"/>
       </geometry>
     <origin xyz = "0.0 -0.001 -0.0345 " rpy = " 0 -1.5708 1.5708"/>
     </collision>
@@ -222,7 +222,7 @@
     </visual>
     <collision>
       <geometry>
-       <mesh filename="package://mycobot_description/urdf/adaptive_gripper/gripper_base.dae"/>
+       <mesh filename="package://mycobot_description/urdf/adaptive_gripper/gripper_base.dae" scale="0.001 0.001 0.001"/>
       </geometry>
     <origin xyz = "0.0 0 -0.012 " rpy = " 0 0 0"/>
     </collision>
@@ -237,7 +237,7 @@
     </visual>
     <collision>
       <geometry>
-       <mesh filename="package://mycobot_description/urdf/adaptive_gripper/gripper_left1.dae"/>
+       <mesh filename="package://mycobot_description/urdf/adaptive_gripper/gripper_left1.dae" scale="0.001 0.001 0.001"/>
       </geometry>
         <origin xyz = "0.039 -0.0133 -0.012 " rpy = " 0 0 0"/>
     </collision>
@@ -252,7 +252,7 @@
     </visual>
     <collision>
       <geometry>
-       <mesh filename="package://mycobot_description/urdf/adaptive_gripper/gripper_left2.dae"/>
+       <mesh filename="package://mycobot_description/urdf/adaptive_gripper/gripper_left2.dae" scale="0.001 0.001 0.001"/>
       </geometry>
         <origin xyz = "0.005 -0.0195 -0.012 " rpy = " 0 0 0"/>
     </collision>
@@ -267,7 +267,7 @@
     </visual>
     <collision>
       <geometry>
-       <mesh filename="package://mycobot_description/urdf/adaptive_gripper/gripper_left3.dae"/>
+       <mesh filename="package://mycobot_description/urdf/adaptive_gripper/gripper_left3.dae" scale="0.001 0.001 0.001"/>
       </geometry>
     <origin xyz = "0.012 0.0025 -0.012 " rpy = " 0 0 0"/>
     </collision>
@@ -282,7 +282,7 @@
     </visual>
     <collision>
       <geometry>
-       <mesh filename="package://mycobot_description/urdf/adaptive_gripper/gripper_right1.dae"/>
+       <mesh filename="package://mycobot_description/urdf/adaptive_gripper/gripper_right1.dae" scale="0.001 0.001 0.001"/>
       </geometry>
         <origin xyz = "-0.039 -0.0133 -0.012 " rpy = " 0 0 0"/>
     </collision>
@@ -297,7 +297,7 @@
     </visual>
     <collision>
       <geometry>
-       <mesh filename="package://mycobot_description/urdf/adaptive_gripper/gripper_right2.dae"/>
+       <mesh filename="package://mycobot_description/urdf/adaptive_gripper/gripper_right2.dae" scale="0.001 0.001 0.001"/>
       </geometry>
         <origin xyz = "-0.005 -0.0195 -0.012 " rpy = " 0 0 0"/>
     </collision>
@@ -312,7 +312,7 @@
     </visual>
     <collision>
       <geometry>
-       <mesh filename="package://mycobot_description/urdf/adaptive_gripper/gripper_right3.dae"/>
+       <mesh filename="package://mycobot_description/urdf/adaptive_gripper/gripper_right3.dae" scale="0.001 0.001 0.001"/>
       </geometry>
     <origin xyz = "-0.012 0.0025 -0.012" rpy = " 0 0 0"/>
     </collision>
